@@ -1,0 +1,7 @@
+E:\technicalWork\ASP\WebApplication3\WebApplication3\bin\publish\WebApplication3.exe
+E:\technicalWork\ASP\WebApplication3\WebApplication3\bin\publish\appsettings.Development.json
+E:\technicalWork\ASP\WebApplication3\WebApplication3\bin\publish\appsettings.json
+E:\technicalWork\ASP\WebApplication3\WebApplication3\bin\publish\WebApplication3.dll
+E:\technicalWork\ASP\WebApplication3\WebApplication3\bin\publish\WebApplication3.deps.json
+E:\technicalWork\ASP\WebApplication3\WebApplication3\bin\publish\WebApplication3.runtimeconfig.json
+E:\technicalWork\ASP\WebApplication3\WebApplication3\bin\publish\WebApplication3.pdb

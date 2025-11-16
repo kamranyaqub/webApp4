@@ -1,0 +1,7 @@
+E:\technicalWork\ASP\WebApplication3\WebApplication3\obj\Release\net8.0\PubTmp\Out\WebApplication3.exe
+E:\technicalWork\ASP\WebApplication3\WebApplication3\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+E:\technicalWork\ASP\WebApplication3\WebApplication3\obj\Release\net8.0\PubTmp\Out\appsettings.json
+E:\technicalWork\ASP\WebApplication3\WebApplication3\obj\Release\net8.0\PubTmp\Out\WebApplication3.dll
+E:\technicalWork\ASP\WebApplication3\WebApplication3\obj\Release\net8.0\PubTmp\Out\WebApplication3.deps.json
+E:\technicalWork\ASP\WebApplication3\WebApplication3\obj\Release\net8.0\PubTmp\Out\WebApplication3.runtimeconfig.json
+E:\technicalWork\ASP\WebApplication3\WebApplication3\obj\Release\net8.0\PubTmp\Out\WebApplication3.pdb
